@@ -11,3 +11,4 @@
 * fetch comments per story optionally
 * fetch article summary
 * provide API for newsletter/recurring email
+* Group by themes/article summary/text extraction
